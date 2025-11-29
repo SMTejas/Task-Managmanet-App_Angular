@@ -1,0 +1,82 @@
+#tasks {
+  padding: 1.75rem;
+  border-radius: 18px;
+  max-height: 60vh;
+  overflow: auto;
+  background: rgba(15, 17, 24, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1rem;
+  color: #f4f6fb;
+  text-wrap: balance;
+}
+
+menu {
+  margin: 0;
+  padding: 0;
+}
+
+menu button {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #ffb703;
+  color: #1b1f24;
+  border-radius: 999px;
+  border: none;
+  padding: 0.55rem 1.5rem;
+  font-size: 0.95rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+menu button:hover,
+menu button:active {
+  background-color: #ffd166;
+  box-shadow: 0 12px 30px rgba(255, 209, 102, 0.35);
+  transform: translateY(-1px);
+}
+
+ul {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: 50vh;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #3a3f4b transparent;
+}
+
+ul::-webkit-scrollbar {
+  width: 6px;
+}
+
+ul::-webkit-scrollbar-thumb {
+  background: #3a3f4b;
+  border-radius: 999px;
+}
+
+@media (min-width: 768px) {
+  h2 {
+    font-size: 1.35rem;
+  }
+
+  menu {
+    width: auto;
+  }
+}

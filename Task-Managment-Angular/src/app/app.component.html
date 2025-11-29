@@ -1,0 +1,21 @@
+<app-header />
+<main>
+  <ul id="users">
+    @for (user of users; track user.id) {
+      <li>
+        <app-user
+          [user]="user"
+          [selected]="user.id === selectedUserId"
+          (select)="onSelectedUser($event)"
+        />
+      </li>
+    }
+  </ul>
+
+  @if (selectedUser) {
+    <app-tasks [userId]="selectedUser.id" [name]="selectedUser.name" />
+  }
+  @else {
+    <p id="fallback" aria-live="polite">Pick a teammate to see their focus list.</p>
+  }
+</main>

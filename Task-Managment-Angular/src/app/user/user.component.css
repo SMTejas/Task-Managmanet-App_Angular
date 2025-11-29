@@ -1,0 +1,40 @@
+button {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  background-color: #1e232c;
+  color: #edf1f7;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 999px;
+  font: inherit;
+  cursor: pointer;
+  width: 100%;
+  min-width: 12rem;
+  text-align: left;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+button:hover,
+button:active,
+.active {
+  background-color: #ffb703;
+  color: #1b1f24;
+  transform: translateY(-1px);
+}
+
+img {
+  width: 2.4rem;
+  height: 2.4rem;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.45);
+}
+
+span {
+  margin: 0;
+  padding: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.02rem;
+}
